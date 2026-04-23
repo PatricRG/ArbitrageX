@@ -1,0 +1,102 @@
+{
+  "mediamarkt.de": {
+    "name": "MediaMarkt DE",
+    "currency": "EUR",
+    "price_regex": "€|\\d{1,3}(?:\\.\\d{3})*,\\d{2}",
+    "search_templates": [
+      "https://www.mediamarkt.de/de/search.html?query={query}",
+      "https://www.mediamarkt.de/de/category/{query}/"
+    ],
+    "cookie_terms": ["akzeptieren", "zustimmen", "accept", "agree", "allow"]
+  },
+  "emag.ro": {
+    "name": "eMAG RO",
+    "currency": "RON",
+    "price_regex": "Lei|\\d{1,3}(?:\\.\\d{3})*,\\d{2}",
+    "search_templates": [
+      "https://www.emag.ro/search/{query}",
+      "https://www.emag.ro/{query}/"
+    ],
+    "cookie_terms": ["accept", "accepta", "agree", "allow"]
+  },
+  "altex.ro": {
+    "name": "Altex RO",
+    "currency": "RON",
+    "price_regex": "Lei|\\d{1,3}\\.\\d{3}",
+    "search_templates": [
+      "https://altex.ro/cauta/{query}/",
+      "https://altex.ro/{query}/"
+    ],
+    "cookie_terms": ["accept", "accepta", "agree", "allow", "inteleg"]
+  },
+  "olx.ro": {
+    "name": "OLX RO",
+    "currency": "RON",
+    "price_regex": "lei|Ron|\\d{1,3}(?:\\.\\d{3})*",
+    "search_templates": [
+      "https://www.olx.ro/oferte/q-{query}/",
+      "https://www.olx.ro/electronice-si-electrocasnice/q-{query}/"
+    ],
+    "cookie_terms": ["accept", "agree", "allow", "ok"]
+  },
+  "amazon.de": {
+    "name": "Amazon DE",
+    "currency": "EUR",
+    "price_regex": "€|\\d+,\\d{2}",
+    "search_templates": [
+      "https://www.amazon.de/s?k={query}",
+      "https://www.amazon.de/s?k={query}&i=computers"
+    ],
+    "cookie_terms": ["accept", "akzeptieren", "agree", "allow"]
+  },
+  "amazon.com": {
+    "name": "Amazon US",
+    "currency": "USD",
+    "price_regex": "\\$|\\d+\\.\\d{2}",
+    "search_templates": [
+      "https://www.amazon.com/s?k={query}",
+      "https://www.amazon.com/s?k={query}&i=computers"
+    ],
+    "cookie_terms": ["accept", "agree", "allow"]
+  },
+  "ebay.de": {
+    "name": "eBay DE",
+    "currency": "EUR",
+    "price_regex": "€|\\d+,\\d{2}",
+    "search_templates": [
+      "https://www.ebay.de/sch/i.html?_nkw={query}",
+      "https://www.ebay.de/sch/i.html?_nkw={query}&_sacat=58058"
+    ],
+    "cookie_terms": ["accept", "akzeptieren", "agree", "allow", "zustimmen"]
+  },
+  "ebay.com": {
+    "name": "eBay US",
+    "currency": "USD",
+    "price_regex": "\\$|\\d+\\.\\d{2}",
+    "search_templates": [
+      "https://www.ebay.com/sch/i.html?_nkw={query}",
+      "https://www.ebay.com/sch/i.html?_nkw={query}&_sacat=58058"
+    ],
+    "cookie_terms": ["accept", "agree", "allow"]
+  },
+  "flip.ro": {
+    "name": "Flip RO",
+    "currency": "RON",
+    "price_regex": "Lei|\\d{1,3}\\.\\d{3}",
+    "search_templates": [
+      "https://www.flip.ro/cauta/{query}/",
+      "https://www.flip.ro/second-hand/{query}/"
+    ],
+    "cookie_terms": ["accept", "accepta", "agree", "allow"]
+  },
+  "vinted.ro": {
+    "name": "Vinted RO",
+    "currency": "RON",
+    "price_regex": "Lei|\\d{1,3}\\.\\d{3}",
+    "search_templates": [
+      "https://www.vinted.ro/catalog?search_text={query}",
+      "https://www.vinted.ro/vetements?search_text={query}"
+    ],
+    "cookie_terms": ["accept", "accepta", "agree", "allow"]
+  }
+}

@@ -1,0 +1,25 @@
+2026/04/22-22:23:16.334 7194b Reusing MANIFEST /home/retrix/Desktop/Scraper_project/data/browser_profile/Default/IndexedDB/https_www.vinted.ro_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/22-22:23:16.334 7194b Recovering log #99
+2026/04/22-22:23:16.334 7194b Reusing old log /home/retrix/Desktop/Scraper_project/data/browser_profile/Default/IndexedDB/https_www.vinted.ro_0.indexeddb.leveldb/000099.log 
+2026/04/22-22:23:16.334 7194b Delete type=2 #98
+2026/04/22-22:23:16.732 71950 Level-0 table #104: started
+2026/04/22-22:23:16.733 71950 Level-0 table #104: 12085 bytes OK
+2026/04/22-22:23:16.734 71950 Delete type=0 #99
+2026/04/22-22:23:16.735 71950 Manual compaction at level-0 from '\x00\x1f\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00 \x00\x00\x00' @ 0 : 0; will stop at '\x00\x1f\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 4535 : 1
+2026/04/22-22:23:16.735 71950 Compacting 1@0 + 1@1 files
+2026/04/22-22:23:16.738 71950 Generated table #105@0: 474 keys, 163005 bytes
+2026/04/22-22:23:16.738 71950 Compacted 1@0 + 1@1 files => 163005 bytes
+2026/04/22-22:23:16.740 71950 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/22-22:23:16.741 71950 Delete type=2 #104
+2026/04/22-22:23:16.741 71949 Manual compaction at level-0 from '\x00\x1f\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 4535 : 1 .. '\x00 \x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/22-22:23:39.123 71953 Level-0 table #107: started
+2026/04/22-22:23:39.124 71953 Level-0 table #107: 14826 bytes OK
+2026/04/22-22:23:39.125 71953 Delete type=2 #101
+2026/04/22-22:23:39.125 71953 Delete type=0 #103
+2026/04/22-22:23:39.125 71950 Manual compaction at level-0 from '\x00 \x00\x00\x00' @ 72057594037927935 : 1 .. '\x00!\x00\x00\x00' @ 0 : 0; will stop at '\x00 \x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 4690 : 1
+2026/04/22-22:23:39.125 71950 Compacting 1@0 + 1@1 files
+2026/04/22-22:23:39.128 71950 Generated table #108@0: 480 keys, 165617 bytes
+2026/04/22-22:23:39.128 71950 Compacted 1@0 + 1@1 files => 165617 bytes
+2026/04/22-22:23:39.129 71950 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/22-22:23:39.129 71950 Delete type=2 #107
+2026/04/22-22:23:39.129 71950 Manual compaction at level-0 from '\x00 \x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 4690 : 1 .. '\x00!\x00\x00\x00' @ 0 : 0; will stop at (end)

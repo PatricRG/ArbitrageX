@@ -1,0 +1,6 @@
+2026/04/23-16:34:58.611 4715e Reusing MANIFEST /home/retrix/Desktop/Scraper_project/data/browser_profile/Default/Local Storage/leveldb/MANIFEST-000001
+2026/04/23-16:34:58.623 4715e Recovering log #50
+2026/04/23-16:34:58.623 4715e Reusing old log /home/retrix/Desktop/Scraper_project/data/browser_profile/Default/Local Storage/leveldb/000050.log 
+2026/04/23-16:35:09.562 47160 Level-0 table #54: started
+2026/04/23-16:35:09.563 47160 Level-0 table #54: 40384 bytes OK
+2026/04/23-16:35:09.564 47160 Delete type=0 #50

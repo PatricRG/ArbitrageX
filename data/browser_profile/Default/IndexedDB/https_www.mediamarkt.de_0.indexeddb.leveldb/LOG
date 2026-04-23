@@ -1,0 +1,7 @@
+2026/04/22-00:20:11.767 65ba6 Reusing MANIFEST /home/retrix/Desktop/Scraper_project/data/browser_profile/Default/IndexedDB/https_www.mediamarkt.de_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/22-00:20:11.767 65ba6 Recovering log #4
+2026/04/22-00:20:11.767 65ba6 Reusing old log /home/retrix/Desktop/Scraper_project/data/browser_profile/Default/IndexedDB/https_www.mediamarkt.de_0.indexeddb.leveldb/000004.log 
+2026/04/22-00:20:11.777 65ba6 Level-0 table #8: started
+2026/04/22-00:20:11.778 65ba6 Level-0 table #8: 550 bytes OK
+2026/04/22-00:20:11.779 65ba6 Delete type=0 #4
+2026/04/22-00:20:11.779 65ba6 Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)

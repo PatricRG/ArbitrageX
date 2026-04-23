@@ -1,0 +1,14 @@
+2026/04/22-22:25:04.872 71a77 Reusing MANIFEST /home/retrix/Desktop/Scraper_project/data/browser_profile/Default/IndexedDB/https_www.vinted.ro_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/22-22:25:04.872 71a77 Recovering log #106
+2026/04/22-22:25:04.872 71a77 Reusing old log /home/retrix/Desktop/Scraper_project/data/browser_profile/Default/IndexedDB/https_www.vinted.ro_0.indexeddb.leveldb/000106.log 
+2026/04/22-22:25:04.872 71a77 Delete type=2 #105
+2026/04/22-22:25:05.255 71a74 Level-0 table #111: started
+2026/04/22-22:25:05.256 71a74 Level-0 table #111: 17504 bytes OK
+2026/04/22-22:25:05.257 71a74 Delete type=0 #106
+2026/04/22-22:25:05.257 71a74 Manual compaction at level-0 from '\x00!\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00"\x00\x00\x00' @ 0 : 0; will stop at '\x00!\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 4865 : 1
+2026/04/22-22:25:05.257 71a74 Compacting 1@0 + 1@1 files
+2026/04/22-22:25:05.260 71a74 Generated table #112@0: 491 keys, 170378 bytes
+2026/04/22-22:25:05.260 71a74 Compacted 1@0 + 1@1 files => 170378 bytes
+2026/04/22-22:25:05.261 71a74 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/22-22:25:05.261 71a74 Delete type=2 #111
+2026/04/22-22:25:05.261 71a74 Manual compaction at level-0 from '\x00!\x01\x03\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 4865 : 1 .. '\x00"\x00\x00\x00' @ 0 : 0; will stop at (end)

@@ -1,0 +1,13 @@
+2026/04/23-17:39:50.008 68f8a Reusing MANIFEST /home/retrix/Desktop/Scraper_project/data/browser_profile/Default/Session Storage/MANIFEST-000001
+2026/04/23-17:39:50.008 68f8a Recovering log #10
+2026/04/23-17:39:50.009 68f8a Level-0 table #12: started
+2026/04/23-17:39:50.010 68f8a Level-0 table #12: 12673 bytes OK
+2026/04/23-17:39:50.011 68f8a Delete type=0 #10
+2026/04/23-17:39:50.011 68f8c Compacting 4@0 + 0@1 files
+2026/04/23-17:39:50.012 68f8c Generated table #14@0: 16 keys, 1040 bytes
+2026/04/23-17:39:50.013 68f8c Compacted 4@0 + 0@1 files => 1040 bytes
+2026/04/23-17:39:50.014 68f8c compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/04/23-17:39:50.014 68f8c Delete type=2 #9
+2026/04/23-17:39:50.014 68f8c Delete type=2 #12
+2026/04/23-17:39:50.014 68f8c Delete type=2 #6
+2026/04/23-17:39:50.014 68f8c Delete type=2 #3

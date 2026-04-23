@@ -1,0 +1,27 @@
+# ── Core Scraping & Stealth ──────────────────────────────────────────────────
+curl_cffi==0.15.0
+requests==2.33.1
+beautifulsoup4==4.14.3
+lxml==5.4.0
+html2text==2025.4.15
+fake-useragent==2.2.0
+
+# ── Dashboard & Data Visuals ────────────────────────────────────────────────
+streamlit==1.56.0
+pandas==3.0.2
+pyarrow==23.0.1
+altair==6.0.0
+watchdog==6.0.0
+
+# ── Universal Scraper & AI ──────────────────────────────────────────────────
+crawl4ai==0.8.6
+playwright==1.58.0
+playwright-stealth==2.0.3
+patchright==1.58.2
+ollama==0.6.1
+pydantic==2.13.2
+aiohttp==3.13.5
+
+# ── Database & Utils ────────────────────────────────────────────────────────
+aiosqlite==0.22.1
+python-dotenv==1.2.2

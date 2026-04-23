@@ -1,0 +1,31 @@
+2026/04/22-00:42:42.491 683ce Creating DB /home/retrix/Desktop/Scraper_project/data/browser_profile/Default/IndexedDB/https_www.flip.ro_0.indexeddb.leveldb since it was missing.
+2026/04/22-00:42:42.493 683ce Reusing MANIFEST /home/retrix/Desktop/Scraper_project/data/browser_profile/Default/IndexedDB/https_www.flip.ro_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/22-00:42:42.574 683d0 Level-0 table #5: started
+2026/04/22-00:42:42.575 683d0 Level-0 table #5: 1262 bytes OK
+2026/04/22-00:42:42.577 683d0 Delete type=0 #3
+2026/04/22-00:42:42.577 683ca Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/22-00:43:08.508 683ce Level-0 table #7: started
+2026/04/22-00:43:08.509 683ce Level-0 table #7: 1926 bytes OK
+2026/04/22-00:43:08.510 683ce Delete type=0 #4
+2026/04/22-00:43:08.510 683c8 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/22-00:43:29.742 683ce Level-0 table #9: started
+2026/04/22-00:43:29.742 683ce Level-0 table #9: 929 bytes OK
+2026/04/22-00:43:29.743 683ce Delete type=0 #6
+2026/04/22-00:43:29.743 683c8 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at '\x00\x05\x00\x00\x05' @ 165 : 1
+2026/04/22-00:43:29.744 683c8 Compacting 1@0 + 1@1 files
+2026/04/22-00:43:29.744 683c8 Generated table #10@0: 57 keys, 1478 bytes
+2026/04/22-00:43:29.744 683c8 Compacted 1@0 + 1@1 files => 1478 bytes
+2026/04/22-00:43:29.745 683c8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/22-00:43:29.746 683c8 Delete type=2 #9
+2026/04/22-00:43:29.746 683c8 Manual compaction at level-0 from '\x00\x05\x00\x00\x05' @ 165 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/22-00:43:56.841 683d0 Level-0 table #12: started
+2026/04/22-00:43:56.842 683d0 Level-0 table #12: 930 bytes OK
+2026/04/22-00:43:56.843 683d0 Delete type=0 #8
+2026/04/22-00:43:56.843 683d0 Delete type=2 #7
+2026/04/22-00:43:56.843 683d0 Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at '\x00\x06\x00\x00\x05' @ 198 : 1
+2026/04/22-00:43:56.843 683d0 Compacting 1@0 + 1@1 files
+2026/04/22-00:43:56.844 683d0 Generated table #13@0: 65 keys, 1549 bytes
+2026/04/22-00:43:56.844 683d0 Compacted 1@0 + 1@1 files => 1549 bytes
+2026/04/22-00:43:56.845 683d0 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/22-00:43:56.845 683d0 Delete type=2 #12
+2026/04/22-00:43:56.845 683ce Manual compaction at level-0 from '\x00\x06\x00\x00\x05' @ 198 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)
